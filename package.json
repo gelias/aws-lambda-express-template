@@ -20,6 +20,6 @@
   "homepage": "https://bitbucket.org/umovme/umovme-ses-bounce#readme",
   "dependencies": {
     "aws-serverless-express": "^3.3.6",
-    "express": "^4.17.1"
+    "express": "^4.22.1"
   }
 }
